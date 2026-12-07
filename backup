@@ -1709,7 +1709,6 @@ COPY public.coins (id, value, name, beginning, ending, currency_id, lowest, coun
 452	10	cents	2021	2021	313	t	0	\N
 453	1	millieme	1956	1971	314	t	0	\N
 454	1	dinar	1994	1994	315	t	0	\N
-456	1	pound	2011	2011	317	t	0	\N
 457	0.25	cent	1870	1904	318	t	0	\N
 463	1	besa	1909	1921	324	t	0	\N
 464	5	lire	1925	1925	325	t	0	\N
@@ -1734,6 +1733,7 @@ COPY public.coins (id, value, name, beginning, ending, currency_id, lowest, coun
 420	1	centavo	2006	2006	281	t	0	(3.30, 5)
 416	1	mongo	1925	1981	276	t	0	(2.86, 5.50)
 460	0.25	penny	1923	1960	321	t	1	\N
+456	1	pound	2011	2011	317	t	0	(2)
 394	1	sente	1979	1992	253	t	1	\N
 432	0.5	kobo	1973	1973	293	t	1	\N
 380	1	tyiyn	2008	2008	239	t	0	(8.50)
